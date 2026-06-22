@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Django
+*.sqlite3
+/media/
+/staticfiles/
+
+# Environnement virtuel
+venv/
+env/
+.env
+
+# PyCharm
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
